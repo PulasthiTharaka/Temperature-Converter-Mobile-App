@@ -8,6 +8,11 @@ A small single-screen Android app that converts temperatures between Celsius and
 
 > Built in October 2021 as a beginner Android exercise.
 
+## Features
+
+- Converts Celsius to Fahrenheit and Fahrenheit to Celsius
+- Shows a message when the field is empty
+
 ## How to use
 
 1. Enter a temperature.
@@ -26,6 +31,10 @@ An empty field shows a message instead of a result.
 | 100 °C to Fahrenheit | 212 °F to Celsius |
 |---|---|
 | <img src="docs/images/to-fahrenheit.png" width="260" alt="100 converted to 212 with Fahrenheit selected"> | <img src="docs/images/to-celsius.png" width="260" alt="212 converted to 100 with Celsius selected"> |
+
+## Tech stack
+
+Java · Android SDK (API 21+) · Gradle
 
 ## Getting started
 
