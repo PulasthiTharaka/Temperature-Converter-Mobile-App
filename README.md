@@ -21,6 +21,12 @@ A small single-screen Android app that converts temperatures between Celsius and
 
 An empty field shows a message instead of a result.
 
+## Screenshots
+
+| 100 °C to Fahrenheit | 212 °F to Celsius |
+|---|---|
+| <img src="docs/images/to-fahrenheit.png" width="260" alt="100 converted to 212 with Fahrenheit selected"> | <img src="docs/images/to-celsius.png" width="260" alt="212 converted to 100 with Celsius selected"> |
+
 ## Getting started
 
 Open the project in Android Studio with **JDK 11** as the Gradle JDK, sync Gradle and run the `app` configuration. It needs Android 5.0 (API 21) or later.
